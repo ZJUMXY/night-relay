@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101215">
+<title>夜航信号 · 跟着一首歌学 Logic Pro</title>
+<meta name="description" content="从零写下一小节鼓点，做出自己的第一首 Drum & Bass。十步图解、触屏鼓机、分轨试听、MIDI 与调音练习。">
+<link rel="icon" type="image/svg+xml" href="learn/cover.svg">
+<link rel="stylesheet" href="home.css">
+<script src="wave.js" defer></script><script src="home.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 44 36" width="40" height="34" stroke-linecap="round" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 24Q-1 18 4 12M10 28Q2 18 10 8M40 24Q45 18 40 12M34 28Q42 18 34 8M16 14V22M22 5V31M28 12V24"/></svg>NIGHT RELAY</div><span>Logic Pro <i> / </i> 中文互动课</span></header>
+<main>
+ <section class="hero">
+  <div class="art" aria-hidden="true"><img src="night.svg" alt="" width="1000" height="860"><div class="imprint">NR — 01</div></div>
+  <div class="intro">
+   <p class="spec">DRUM &amp; BASS <i>·</i> 174 BPM <i>·</i> F MINOR</p>
+   <h1>夜航信号</h1>
+   <h2>跟着一首歌学 Logic Pro</h2>
+   <p class="lede">从两下底鼓开始，给它加上低音、和弦和旋律。拿手机跟着听，在 Mac 上做出自己的第一首歌。</p>
+   <div class="player">
+    <div class="versions" role="group" aria-label="切换试听曲目"><button data-track="0" aria-pressed="true">四轨练习曲</button><button data-track="1" aria-pressed="false">Hard Mix 完整版</button></div>
+    <div class="transport">
+     <button id="play" aria-label="播放练习曲"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path id="mark" d="M6 3 22 12 6 21Z"/></svg></button>
+     <div class="wave"><div id="bars" aria-hidden="true"></div><input id="time" aria-label="试听进度" type="range" min="0" max="44.14" value="0" step="0.01"></div>
+     <div class="clock"><output id="position">0:00</output><span id="end">0:44</span></div>
+    </div>
+    <audio id="music" preload="none" src="learn/audio/mix.m4a"></audio><p id="problem" role="status" hidden></p>
+   </div>
+  </div>
+ </section>
+ <section class="courses" aria-label="课程选择">
+  <a href="learn/" id="start"><div class="tag"><b>01</b> 零基础入门 <span id="status">10 步图解</span></div>
+  <div class="title"><h3 id="go">从空白工程开始</h3><b class="arrow">↗</b></div><p>认出第一件乐器，写出四小节，排成 44 秒的歌。</p></a>
+  <a href="studio/"><div class="tag"><b>02</b> 进阶制作 <span>10 轨听练</span></div>
+  <div class="title"><h3>拆开完整版试听</h3><b class="arrow">↗</b></div><p>逐轨开关鼓和贝斯，学会调整旋律、空间感与音量。</p></a>
+ </section>
+ <section class="quick"><h2>直接练习</h2><div><a href="learn/#step-3">敲一小节鼓</a><a href="learn/#step-8">编排 32 小节</a><a href="studio/#song">整曲导听</a><a href="studio/#lab">调音实战</a></div></section>
+</main>
+<footer><span>建议戴耳机试听。入门进度保存在当前浏览器。</span><a href="https://github.com/ZJUMXY/night-relay">GitHub ↗</a></footer>
+</body></html>

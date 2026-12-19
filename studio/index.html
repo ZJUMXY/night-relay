@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101215">
+<title>夜航信号 · Hard Mix ｜Logic Pro 分轨听练</title>
+
+
+
+<meta name="description" content="在手机或电脑上拆解《夜航信号》Hard Mix 的十条音轨，听清鼓点和主旋律，跟着截图练习 Logic Pro。">
+<link rel="stylesheet" href="studio.css"><link rel="icon" type="image/svg+xml" href="../learn/cover.svg">
+</head>
+<body>
+<main id="guide"><div class="breadcrumbs"><a href="../">← 课程首页</a><a href="../learn/">零基础入门 →</a></div>
+<header class="mast">
+ <div class="release"><a class="coverLink" href="../" aria-label="返回课程首页"><svg viewBox="0 0 120 120" class="cover" role="img" aria-label="夜航信号，红日与发射塔">
+ <defs>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#212a38"/><stop offset=".58" stop-color="#af5040"/><stop offset=".83" stop-color="#ff9a60"/><stop offset="1" stop-color="#101722"/></linearGradient>
+ <linearGradient id="disc" x2="0" y2="1"><stop stop-color="#ffd084"/><stop offset="1" stop-color="#ff5738"/></linearGradient>
+ </defs>
+ <path fill="url(#night)" d="M0 0h120v120H0z"/><circle cx="76" cy="52" r="36" fill="url(#disc)"/><circle fill="#fffce8" cx="30" cy="16" r="0.5"/><circle fill="#fffce8" cx="117" cy="60" r="0.8"/><circle fill="#fffce8" cx="74" cy="8" r="0.8"/><circle fill="#fffce8" cx="1" cy="60" r="0.5"/><circle fill="#fffce8" cx="24" cy="60" r="0.8"/><circle fill="#fffce8" cx="50" cy="19" r="0.35"/><circle fill="#fffce8" cx="94" cy="1" r="0.8"/><circle fill="#fffce8" cx="99" cy="8" r="0.35"/><circle fill="#fffce8" cx="97" cy="5" r="0.5"/><circle fill="#fffce8" cx="99" cy="3" r="0.5"/><circle fill="#fffce8" cx="119" cy="17" r="0.5"/><circle fill="#fffce8" cx="12" cy="4" r="0.35"/><circle fill="#fffce8" cx="33" cy="55" r="0.8"/><circle fill="#fffce8" cx="115" cy="43" r="0.8"/><circle fill="#fffce8" cx="117" cy="3" r="0.5"/><circle fill="#fffce8" cx="69" cy="13" r="0.8"/><circle fill="#fffce8" cx="36" cy="15" r="0.35"/><circle fill="#fffce8" cx="11" cy="44" r="0.35"/><circle fill="#fffce8" cx="52" cy="19" r="0.35"/><circle fill="#fffce8" cx="37" cy="54" r="0.5"/><circle fill="#fffce8" cx="111" cy="15" r="0.35"/><circle fill="#fffce8" cx="77" cy="5" r="0.5"/><circle fill="#fffce8" cx="4" cy="39" r="0.35"/><circle fill="#fffce8" cx="9" cy="13" r="0.8"/><circle fill="#fffce8" cx="68" cy="4" r="0.35"/><circle fill="#fffce8" cx="19" cy="5" r="0.5"/><circle fill="#fffce8" cx="40" cy="46" r="0.35"/><path d="M-1 72L14 56L19 59L33 50L49 63L56 62L65 71L76 64L88 71L100 59L120 48V120H0Z" fill="#713942"/><path d="M0 69L12 75L31 61L41 67L47 66L69 79L80 73L88 77L120 57V120H0Z" fill="#342837"/><path d="M2 22L72 4M60 32L112 18" stroke="#fff6dc" stroke-width=".7"/>
+ <path d="M0 72L17 62L37 65L57 80L90 84L120 73V120H0Z" fill="#101821"/>
+ <path d="M19 67L30 20L40 70M30 20V10M25 40H35M23 51H37M33 32L24 41L37 51L21 63M27 32L34 41L23 51L39 63" stroke="#101821" stroke-width="2" fill="none"/>
+ <path d="M24 31H36M21 40H39" stroke="#101821" stroke-width="2"/><circle cx="30" cy="10" r="4.8" fill="#ff9771" opacity=".32"/><circle cx="30" cy="10" r="2" fill="#fff2c1"/>
+ <path d="M-20 129L68 82L121 128M7 124L68 82L103 129M40 124L68 82L87 125" fill="none" stroke="#ff7042" stroke-width="1"/><path d="M0 84.0h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/><path d="M0 84.72h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/><path d="M0 86.88h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/><path d="M0 90.48h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/><path d="M0 95.52h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/><path d="M0 102.0h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/><path d="M0 109.92h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/><path d="M0 119.28h120" stroke="#ff9257" opacity=".45" stroke-width=".65"/></svg></a><div><p class="eyebrow">NIGHT RELAY　/　HARD MIX</p>
+ <h1>夜航信号 <span>Logic Pro 分轨听练</span></h1>
+ <p class="spec">Drum &amp; Bass <i></i> 174 BPM <i></i> F 小调 <i></i> 4/4</p></div></div>
+ <nav class="pageNav" aria-label="课程目录">
+  <button data-page="0" aria-pressed="true"><small>01</small>分轨听练</button>
+  <button data-page="1" aria-pressed="false"><small>02</small>整曲导听</button>
+  <button data-page="2" aria-pressed="false"><small>03</small>Logic 入门</button>
+  <button data-page="3" aria-pressed="false"><small>04</small>调音实战</button>
+ </nav>
+</header>
+<noscript>请允许浏览器运行 JavaScript，再刷新页面。</noscript>
+<p id="alert" hidden role="alert"></p>
+<section id="mixer" class="chapter" aria-label="分轨听练">
+ <div class="choices" role="group" aria-label="选择四小节循环">
+  <button data-clip="0" aria-pressed="true"><span>17–20</span>鼓和旋律</button>
+  <button data-clip="1"><span>65–68</span>给贝斯留白</button>
+  <button data-clip="2"><span>89–92</span>四拍重踢</button>
+  <button data-clip="3"><span>93–96</span>回到切分</button>
+ </div>
+ <div class="transport">
+  <div class="flex">
+   <button id="restart" aria-label="回到循环起点" title="回到循环起点"><svg width="19" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M2 3h2.5v14H2zm4 7 12-7v14z"/></svg></button>
+   <button class="primary" id="play"><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path id="playIcon" d="M2 0L16 8 2 16Z"/></svg><span id="playText">播放</span></button>
+   <div class="counter"><output id="pos">17 · 1</output><small>小节 · 拍</small></div>
+   <div class="speed" role="group" aria-label="试听速度"><button data-speed="1" aria-pressed="true">原速</button><button data-speed="0.5" aria-pressed="false" title="半速同时降低一个八度">半速</button></div>
+   <button id="mono" aria-pressed="false" title="按下后，将分轨试听的左右声道合并成单声道">单声道</button>
+   <label class="vol"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h4l5-4v12l-5-4H1Z" fill="currentColor"/><path d="M13 6q4 4 0 8M16 3q6 7 0 14"/></svg><input id="vol" type="range" min="0" max="100" step="1" value="72" aria-label="分轨试听总音量"></label>
+  </div>
+  <div id="presets" role="group" aria-label="试听组合"><button data-set="0">主鼓</button><button data-set="1" aria-pressed="true">鼓＋旋律</button><button data-set="2">完整鼓组</button><button data-set="3">鼓＋低音</button><button data-set="6">贝斯</button><button data-set="4">和声</button><button data-set="5">全混音</button></div>
+ </div>
+ <p id="slowNote" hidden>半速用于数拍，试听音高也会降低一个八度。工程本身仍为 174 BPM。</p>
+ <p class="loadState" id="loading" role="status" hidden></p>
+ <div class="bench">
+  <div class="rhythm">
+   <div class="tinyLine"><b class="eyebrow">听拍练习</b><small id="loopTag">17–20 小节循环</small></div>
+   <h2 id="topic">哪一个音没跟着鼓走？</h2>
+   <p id="task">按播放，先听第 17 小节的五个音。数「1、2、3、4」，找出唯一没有和底鼓或军鼓一起响的音。</p>
+   <div id="bars" class="barNav" role="group" aria-label="跳转到小节"></div>
+   <div id="matrix" aria-label="当前小节十六分音符网格"></div>
+   <div class="result"><span id="count">4 / 5</span><span id="countTitle">旋律起音与主鼓重合</span></div>
+   <p id="where"></p>
+   <p class="fine">每格是一个十六分音符。点上方格子可跳转。黑点标记与主鼓同时起音的旋律，只显示主要鼓点，不含回声和轻击。</p>
+   <div class="tipBox"><b id="trackName">09　Lead · 主旋律</b><p id="detail"></p><button id="focus">只听这一轨</button></div>
+  </div>
+  <div class="desk">
+   <div class="deskTop"><span><strong>10 轨混音器</strong> <small id="activeCount">3 轨发声</small></span><div><button id="clear">清除独奏</button><button id="reset">恢复全混音</button></div></div>
+   <div class="deskHead"><span>点轨名看听法</span><span>M 静音 · S 独奏</span><div id="timeline"></div><span>音量 / dB</span></div>
+   <div id="lanes"></div>
+   <p id="mixhint" class="fine">点击波形定位。双击推子归零。网页内的静音、独奏和推子不会修改 Logic 工程。</p>
+  </div>
+ </div>
+ <div class="endline"><span>点「贝斯」再切换单声道，比较低音的重量与宽度。分轨已包含音色和效果，波形逐轨放大显示。</span><button data-go="1">接着听整曲 →</button></div>
+</section>
+<section class="chapter" id="whole" aria-label="整曲导听" hidden>
+ <div class="wholeHead"><div><p class="eyebrow">112 小节　/　02:34</p><h2>一首歌的能量怎么变化？</h2><p>点任一段落从那里开始听。观察什么时候加入声音，什么时候让声音退出。</p></div>
+ <audio controls id="full" preload="none" aria-label="夜航信号 Hard Mix 完整母带" src="audio/full.m4a"></audio></div>
+ <div class="progressBox"><div id="progressBand" aria-label="段落时长比例"></div><p id="story"></p></div>
+ <div id="sections"></div>
+ <div class="endline"><span>整曲使用单独处理过的母带，响度与分轨叠加略有差别。时间显示到整秒，跳转按小节起点计算。</span><button data-go="2">在 Logic 里试一遍 →</button></div>
+</section>
+<section class="chapter" id="practice" aria-label="Logic 实操" hidden>
+ <div class="startHere">
+ <div><p class="eyebrow">LOGIC PRO　/　实操课</p><h2>从听清鼓点到改出自己的四小节</h2></div>
+ <p>手机上可用「分轨听练」体验前三步。Mac 操作示例使用本地的 <b>Night Relay - Hard.logicx</b>，本站不含工程包。改音符可单独下载并打开 <a href="downloads/Night-Relay-Hard.mid" download="Night Relay - Hard.mid">Night Relay - Hard.mid ↓</a>。快捷键按 Mac 默认设置书写。</p>
+</div>
+
+<div id="nr-hard-map" role="region" aria-labelledby="nr-hard-map-title" lang="zh-CN">
+
+<div class="nm-heading"><h2 id="nr-hard-map-title">在 Logic Pro 里找控件</h2><span>界面示意</span></div>
+<p class="nm-intro">点选下方标签，跟着橙色框在自己的工程里试一遍。</p>
+<div class="nm-tour" role="radiogroup" aria-label="Logic Pro 控件位置">
+<input type="radio" class="nm-radio" id="nr-hard-go-0" name="nr-hard-tour" aria-controls="nr-hard-tip-0" checked><input type="radio" class="nm-radio" id="nr-hard-go-1" name="nr-hard-tour" aria-controls="nr-hard-tip-1" ><input type="radio" class="nm-radio" id="nr-hard-go-2" name="nr-hard-tour" aria-controls="nr-hard-tip-2" ><input type="radio" class="nm-radio" id="nr-hard-go-3" name="nr-hard-tour" aria-controls="nr-hard-tip-3" ><input type="radio" class="nm-radio" id="nr-hard-go-4" name="nr-hard-tour" aria-controls="nr-hard-tip-4" ><input type="radio" class="nm-radio" id="nr-hard-go-5" name="nr-hard-tour" aria-controls="nr-hard-tip-5" >
+<div class="nm-tabs"><label class="nm-tab nm-tab-0" for="nr-hard-go-0">播放</label><label class="nm-tab nm-tab-1" for="nr-hard-go-1">速度与调性</label><label class="nm-tab nm-tab-2" for="nr-hard-go-2">标尺定位</label><label class="nm-tab nm-tab-3" for="nr-hard-go-3">循环</label><label class="nm-tab nm-tab-4" for="nr-hard-go-4">静音与独奏</label><label class="nm-tab nm-tab-5" for="nr-hard-go-5">混音器</label></div>
+<div class="nm-copy" aria-live="polite"><div class="nm-tip nm-tip-0" id="nr-hard-tip-0"><b>空格键</b><span>点控制条上的三角形开始播放，再按空格键停止。试着轻声数「1、2、3、4」，每四拍进入下一小节。</span></div><div class="nm-tip nm-tip-1" id="nr-hard-tip-1"><b>174 BPM</b><span>看顶部显示屏。174 表示每分钟 174 拍，4/4 表示每小节有四拍，Fmin 表示 F 小调。</span></div><div class="nm-tip nm-tip-2" id="nr-hard-tip-2"><b>第 89 小节</b><span>单击标尺下半部的 89，把播放头移到四拍底鼓开始的位置。听到第 93 小节，底鼓重新切入拍子之间。</span></div><div class="nm-tip nm-tip-3" id="nr-hard-tip-3"><b>C</b><span>在标尺上半部从 17 拖到 21，黄色条会圈出第 17–20 小节。按 C 开关循环，来回听旋律和鼓的落点。</span></div><div class="nm-tip nm-tip-4" id="nr-hard-tip-4"><b>M / S</b><span>点 01、02、09 轨道头的 S，共同独奏底鼓、军鼓和主旋律。清除独奏后，点 09 的 M，听拿掉旋律的效果。</span></div><div class="nm-tip nm-tip-5" id="nr-hard-tip-5"><b>X</b><span>点左上方的推子图标或按 X。找到 06 Reese，把推子拉低 6 dB，再恢复原位，听贝斯的粗糙感怎样变化。</span></div></div>
+<div class="nm-session" role="img" aria-label="Night Relay Hard 版工程界面示意。上方是控制条和标尺，左边是轨道头，右边是十条音频的真实波形。">
+ <div class="nm-top">
+  <div class="nm-start"><span class="nm-mix nm-hit-5"><svg class="nm-icon" aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7m0 4v5M11 3v2m0 4v10M18 3v10m0 4v2M1.5 12h5M8.5 7h5m2 8h5" stroke-width="2.2"/></svg></span><span class="nm-context">Hard</span></div>
+  <div class="nm-transport"><span class="nm-play nm-hit-0"><svg class="nm-icon" aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="14" height="14" rx="1" fill="currentColor" stroke="none"/></svg><svg class="nm-icon" aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3 19 11 5 19Z" fill="currentColor" stroke="none"/></svg></span><span class="nm-rec"><svg class="nm-icon" aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" fill="#f66865" stroke="none"/></svg></span><span class="nm-loop nm-hit-3"><svg class="nm-icon" aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11V9a3 3 0 0 1 3-3h13m-3-3 3 3-3 3M20 11v2a3 3 0 0 1-3 3H4m3 3-3-3 3-3"/></svg></span></div>
+  <div class="nm-lcd"><div class="nm-display"><strong>001</strong><small>BAR</small></div><div class="nm-key nm-hit-1"><div class="nm-display"><strong>174</strong><small>BPM</small></div><div class="nm-display"><strong>4/4</strong><small>Fmin</small></div></div></div>
+  <div class="nm-end"><svg class="nm-icon" aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="14" height="16" rx="2"/><path d="M8 7h6M8 11h6m-6 4h4"/></svg></div>
+ </div>
+ <div class="nm-edit">
+  <div class="nm-row nm-ruler">
+   <div class="nm-head"><svg class="nm-icon" aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4v14M4 11h14"/></svg><span>TRACKS</span></div>
+   <div class="nm-axis nm-hit-2"><span class="nm-cycleband"></span><span class="nm-endbar">21</span><div class="nm-bars"><span>1</span><span>9</span><span>17</span><span>25</span><span>33</span><span>41</span><span>49</span><span>57</span><span>65</span><span>73</span><span>81</span><span>89</span><span>97</span><span>105</span></div></div>
+  </div>
+  <div class="nm-needle"></div>
+  <div class="nm-row" style="--nm-tint:#ffb384">
+ <div class="nm-track"><span class="nm-num">01</span><span class="nm-name">Kick</span><span class="nm-ms nm-hit-4"><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-01.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#ffb384">
+ <div class="nm-track"><span class="nm-num">02</span><span class="nm-name">Snare</span><span class="nm-ms nm-hit-4"><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-02.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#ffb384">
+ <div class="nm-track"><span class="nm-num">03</span><span class="nm-name">Hats</span><span class="nm-ms "><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-03.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#ffb384">
+ <div class="nm-track"><span class="nm-num">04</span><span class="nm-name">Break</span><span class="nm-ms "><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-04.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#75dcca">
+ <div class="nm-track"><span class="nm-num">05</span><span class="nm-name">Sub</span><span class="nm-ms "><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-05.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#75dcca">
+ <div class="nm-track"><span class="nm-num">06</span><span class="nm-name">Reese</span><span class="nm-ms "><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-06.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#83caff">
+ <div class="nm-track"><span class="nm-num">07</span><span class="nm-name">Keys</span><span class="nm-ms "><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-07.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#83caff">
+ <div class="nm-track"><span class="nm-num">08</span><span class="nm-name">Pad</span><span class="nm-ms "><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-08.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#b1dfff">
+ <div class="nm-track"><span class="nm-num">09</span><span class="nm-name">Lead</span><span class="nm-ms nm-hit-4"><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-09.svg"></div>
+</div><div class="nm-row" style="--nm-tint:#d2b5f8">
+ <div class="nm-track"><span class="nm-num">10</span><span class="nm-name">FX</span><span class="nm-ms "><span>M</span><span>S</span></span><span class="nm-fader"></span></div>
+ <div class="nm-audio"><img class="nm-wave" aria-hidden="true" loading="lazy" decoding="async" alt="" src="images/wave-10.svg"></div>
+</div>
+ </div>
+</div>
+</div>
+<p class="nm-caption">波形取自 Hard 版的 10 条音轨，逐轨缩放以便看清起音。示意区不控制播放。</p>
+</div>
+<div class="lessons">
+ <article><div class="num">01</div><div><h3>从第一段 Drop 开始</h3>
+ <p>横向是时间，左侧每一行是一条轨道，右侧有波形的长条叫音频片段。按空格键播放或停止。单击标尺下半部的 17，白色播放头会落在第一次鼓、贝斯和旋律齐入的位置。</p>
+ <p>在标尺上半部从 <strong>17 拖到 21</strong>，黄色循环条就覆盖第 17–20 小节。右端是下一小节的起点。用 <kbd>C</kbd> 开关循环，切回整曲前先关掉它。</p>
+ <details class="nr-apple-lens"><summary>看截图　黄色循环条要拖到哪儿？</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:660px;--nral-m:435px"><img width="950" height="202" loading="lazy" decoding="async" alt="标尺上从 9 到 13 的黄色条覆盖四小节" src="images/logic-01.png"></button><figcaption>图中黄色条从 9 到 13，实际循环第 9 至 12 小节。照这个方法，在《夜航信号》里从 17 拖到 21。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp59e41e86/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp59e41e86/mac">设置循环</a></div></article>
+ <article><div class="num">02</div><div><h3>把主旋律和鼓拆开听</h3>
+ <p>点亮 01 Kick 和 02 Snare 轨道头的 <kbd>S</kbd>，跟着数四拍。再点亮 09 Lead 的 <kbd>S</kbd>。第一拍和第二拍分别听到底鼓、军鼓带着旋律一起响。第二拍前还有一个很短的 E♭，它把旋律带向 F。</p>
+ <p>关掉三个 S，再按 04 Break 的 <kbd>M</kbd> 静音。鼓点之间没了轻敲和切片，节拍依然相同。再点一次 M 把碎鼓加回来。</p>
+ <a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpbc21a09d/mac">静音与独奏</a></div></article>
+ <article><div class="num">03</div><div><h3>在混音器里分清两种低音</h3>
+ <p>把循环改为 65 到 69。按 <kbd>X</kbd> 打开混音器，轮流静音 05 Sub 和 06 Reese。关掉 Sub，低频重量会减轻。关掉 Reese，较宽的摩擦声会消失。第 66 小节没有新的主旋律音符，尤其好辨认。</p>
+ <p>把 06 的推子从 0 dB 拉至 −6 dB，再按住 <kbd>⌥</kbd> 点推子回到 0 dB。0 dB 表示保持录入的电平。这里的十轨已分别调过音量，同样的推子位置也会有不同的响度。</p>
+ <details class="nr-apple-lens"><summary>看截图　哪一根是音量推子？</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:380px;--nral-m:295px"><img width="755" height="1474" loading="lazy" decoding="async" alt="三条混音器通道的音量推子、电平表和 M、S 按钮" src="images/logic-02.png"></button><figcaption>先按底部的轨道名找到 06 Reese。拖动左侧灰色滑块调音量，旁边跳动的绿条用来观察电平变化。图中最右侧 Stereo Out 是总输出。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpbc219210/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp8ec34eec/mac">通道条音量</a></div></article>
+ <article><div class="num">04</div><div><h3>剪出两小节，给碎鼓留空</h3>
+ <p>在工程副本里暂停播放，只选 04 Break 的片段。把播放头放在第 17 小节起点，按 <kbd>⌘ T</kbd>。选中切开后右侧的片段，在第 19 小节起点再切一次。</p>
+ <p>单击刚切出来的两小节，按 <kbd>Delete</kbd>，让第 17–18 小节暂时只保留其他轨。把这两小节和第 19–20 小节接着听，最后用 <kbd>⌘ Z</kbd> 撤销删除和两次拆分。若弹窗提到删除磁盘文件，选取消。</p>
+ <a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp88368bc1/mac">拆分片段</a></div></article>
+ <article><div class="num">05</div><div><h3>在钢琴卷帘里提前半拍</h3>
+ <p>通过「文件 → 打开」单独打开 <b>Night Relay - Hard.mid</b>。选 09 Lead 的 MIDI 片段，按 <kbd>P</kbd>。彩条横向表示开始时间和长度，纵向是音高。第 17 小节依次是 C、E♭、F、C、A♭。</p>
+ <p>把第四个音 C 从第 3 拍后半拍移到第 3 拍，保持在同一行。放大到能看清十六分音符时，刚好往左移动两格。先听它与底鼓分开，再撤销。去第 89 小节听同一句旋律怎样跟着每拍都响的底鼓落到正拍。</p>
+ <p>MIDI 有九条演奏轨和段落标记，播放音色取决于软件乐器。10 FX 的扫频、噪声和其他音效只在音频工程里。</p>
+ <details class="nr-apple-lens"><summary>看截图　在哪里移动音符？</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:810px;--nral-m:582px"><img width="1306" height="479" loading="lazy" decoding="async" alt="钢琴卷帘左边是琴键，右边是横向排列的音符" src="images/logic-03.png"></button><figcaption>找第 17 小节的第四个音。用指针抓住彩条中间，沿同一行向左移两格。若抓住右边缘，会改到音符的长度。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa9111b0d/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpdf6a3851/mac">打开 MIDI</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa9111b0d/mac">钢琴卷帘</a></div></article>
+ <article><div class="num">06</div><div><h3>并轨导出，先检查首尾</h3>
+ <p>回到音频工程，关闭循环、清除所有独奏和不需要的静音。播放最响的第 89–92 小节，观察 Stereo Out 有没有过载。如果总输出亮红，先降低混音电平。</p>
+ <p>按 <kbd>⌘ B</kbd>，在并轨窗口将起点设为 <b>1 1 1 1</b>，终点设为 <b>113 1 1 1</b>。选「未压缩」（Uncompressed，部分版本显示 PCM），文件类型选 WAVE、24 位、44.1 kHz、间插（Interleaved），归一化选关，用新名字导出。回听文件开头、两次 Drop 和最后的混响。全曲约 2 分 34 秒。</p>
+ <details class="nr-apple-lens"><summary>看截图　并轨窗口怎么填？</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:730px;--nral-m:465px"><img width="1092" height="804" loading="lazy" decoding="async" alt="并轨窗口左侧选中 Uncompressed，右侧列出文件类型和音频格式" src="images/logic-04.png"></button><figcaption>图里是另一个项目。导出本课完整的 112 小节时，把左侧 End 改成 113 1 1 1，Normalize 改成 Off。右侧把 AIFF 改成 WAVE，48 kHz 改成 44.1 kHz。最后点右下角 OK。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpb7e35135/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp785a41c3/mac">并轨</a></div></article>
+</div>
+<details class="further"><summary>文件怎么用　工程、MIDI 和 WAV 有什么区别？</summary>
+<p><b>工程</b>用来剪辑、调音量和加效果。音色、失真、混响和低音让位已经做进十条音频里。<b>MIDI</b>适合改写音符和节奏。<b>WAV</b> 是完整母带，可用来检查自己混音的整体平衡。比较时先调到听起来差不多响。</p>
+<p>需要重新导入素材时，访达中按住 Control 点按工程，选择「显示包内容」，把 Media/Audio Files 中的十条 WAV 拷贝出来。在 174 BPM、4/4、44.1 kHz 的新工程中选择保留项目速度，把十个文件一起拖到轨道区第 1 小节，选择创建新轨道。确保十个片段的左边缘都在同一位置。</p>
+<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpd1e675e5/mac">拖放创建轨道</a></details>
+
+ <div class="endline"><span>手机上可以听分轨、看图练习。编辑工程或导入 MIDI 时，请在 Mac 上打开 Logic Pro。</span><button data-go="3">去调音实战 →</button></div>
+</section>
+<section class="chapter" id="labs" aria-label="调音实战" hidden><div class="labtop">
+ <div><p class="eyebrow">HARD MIX　/　动手复现</p><h2>保留主旋律的力度，柔化高频、拓宽声场</h2>
+ <p>先听同一句的三个处理阶段，再用 Logic 自带插件练习。下方各节依次讲解这首歌的音色、节奏、低音空间与分段音量。</p></div>
+ <div class="downloads"><a class="zipkit" id="kitDownload" download="Night Relay - Hard Mix - Practice.zip" href="downloads/Night-Relay-Practice.zip">下载 4 条练习素材 ↓</a><small>ZIP · 约 21 MB</small></div>
+</div>
+<section id="fxlab" aria-labelledby="fxname">
+
+<div class="fxheader">
+ <h3 id="fxname"><b>09 LEAD</b>同一句旋律，分三步听</h3>
+ <a href="audio/lead-0.wav" download="Night Relay - Hard - 09 Lead - 17-20 - Before EQ.wav" id="fxfile"><svg width="15" height="15" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" fill="none" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 10v4h12v-4"/></svg>下载处理前的 4 小节 WAV</a>
+</div>
+<div class="fxreel">
+ <div class="fxctrl">
+  <button type="button" id="fxreset" aria-label="回到第 17 小节起点" title="回到第 17 小节"><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 3h2.5v14H2zm4 7 12-7v14z"/></svg></button>
+  <button type="button" id="fxplay"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path id="fxicon" d="M2 0L16 8 2 16Z"/></svg><span id="fxlabel">播放</span></button>
+  <output id="fxclock" aria-label="小节与拍">17 · 1</output>
+ </div>
+ <div class="fxstrip" aria-hidden="true"><svg viewBox="0 0 360 56" preserveAspectRatio="none"><path d="M0.5 7v42M1.5 7v42M2.5 7v42M3.5 7v42M4.5 7v42M5.5 7v42M6.5 6v44M7.5 6v44M8.5 6v44M9.5 6v44M10.5 6v44M11.5 6v44M12.5 6v44M13.5 6v44M14.5 7v42M15.5 14v28M16.5 5v46M17.5 5v46M18.5 6v44M19.5 6v44M20.5 6v44M21.5 8v40M22.5 2v52M23.5 4v48M24.5 5v46M25.5 6v44M26.5 6v44M27.5 6v44M28.5 6v44M29.5 6v44M30.5 6v44M31.5 5v46M32.5 6v44M33.5 6v44M34.5 6v44M35.5 6v44M36.5 6v44M37.5 7v42M38.5 7v42M39.5 7v42M40.5 7v42M41.5 7v42M42.5 7v42M43.5 7v42M44.5 7v42M45.5 7v42M46.5 7v42M47.5 7v42M48.5 13v30M49.5 21v14M50.5 23v10M51.5 24v8M52.5 24v8M53.5 25v6M54.5 25v6M55.5 25v6M56.5 7v42M57.5 7v42M58.5 7v42M59.5 7v42M60.5 7v42M61.5 7v42M62.5 6v44M63.5 6v44M64.5 6v44M65.5 6v44M66.5 12v32M67.5 5v46M68.5 6v44M69.5 6v44M70.5 6v44M71.5 6v44M72.5 5v46M73.5 5v46M74.5 6v44M75.5 6v44M76.5 6v44M77.5 6v44M78.5 6v44M79.5 6v44M80.5 6v44M81.5 6v44M82.5 7v42M83.5 10v36M84.5 22v12M85.5 24v8M86.5 24v8M87.5 24v8M88.5 25v6M89.5 26v4M90.5 7v42M91.5 7v42M92.5 7v42M93.5 7v42M94.5 7v42M95.5 7v42M96.5 6v44M97.5 6v44M98.5 6v44M99.5 6v44M100.5 6v44M101.5 6v44M102.5 6v44M103.5 6v44M104.5 6v44M105.5 7v42M106.5 7v42M107.5 7v42M108.5 6v44M109.5 7v42M110.5 7v42M111.5 7v42M112.5 7v42M113.5 9v38M114.5 15v26M115.5 22v12M116.5 24v8M117.5 25v6M118.5 25v6M119.5 25v6M120.5 26v4M121.5 26v4M122.5 26v4M123.5 5v46M124.5 5v46M125.5 5v46M126.5 5v46M127.5 5v46M128.5 6v44M129.5 6v44M130.5 7v42M131.5 7v42M132.5 12v32M133.5 22v12M134.5 25v6M135.5 5v46M136.5 5v46M137.5 5v46M138.5 5v46M139.5 6v44M140.5 6v44M141.5 6v44M142.5 9v38M143.5 20v16M144.5 24v8M145.5 25v6M146.5 7v42M147.5 7v42M148.5 7v42M149.5 8v40M150.5 7v42M151.5 7v42M152.5 7v42M153.5 7v42M154.5 7v42M155.5 6v44M156.5 6v44M157.5 6v44M158.5 8v40M159.5 8v40M160.5 7v42M161.5 6v44M162.5 7v42M163.5 8v40M164.5 20v16M165.5 24v8M166.5 25v6M167.5 26v4M168.5 24v8M169.5 22v12M170.5 24v8M171.5 24v8M172.5 24v8M173.5 25v6M174.5 25v6M175.5 25v6M176.5 26v4M177.5 26v4M178.5 26v4M179.5 26v4M180.5 7v42M181.5 7v42M182.5 7v42M183.5 7v42M184.5 7v42M185.5 7v42M186.5 6v44M187.5 6v44M188.5 6v44M189.5 6v44M190.5 6v44M191.5 6v44M192.5 6v44M193.5 6v44M194.5 7v42M195.5 17v22M196.5 5v46M197.5 5v46M198.5 5v46M199.5 6v44M200.5 6v44M201.5 10v36M202.5 2v52M203.5 4v48M204.5 5v46M205.5 6v44M206.5 6v44M207.5 6v44M208.5 6v44M209.5 6v44M210.5 6v44M211.5 5v46M212.5 6v44M213.5 6v44M214.5 6v44M215.5 6v44M216.5 6v44M217.5 7v42M218.5 7v42M219.5 7v42M220.5 7v42M221.5 8v40M222.5 7v42M223.5 18v20M224.5 25v6M225.5 22v12M226.5 22v12M227.5 23v10M228.5 23v10M229.5 24v8M230.5 24v8M231.5 25v6M232.5 25v6M233.5 25v6M234.5 25v6M235.5 25v6M236.5 7v42M237.5 7v42M238.5 7v42M239.5 7v42M240.5 7v42M241.5 7v42M242.5 7v42M243.5 6v44M244.5 6v44M245.5 6v44M246.5 6v44M247.5 3v50M248.5 4v48M249.5 4v48M250.5 7v42M251.5 6v44M252.5 6v44M253.5 6v44M254.5 6v44M255.5 5v46M256.5 6v44M257.5 7v42M258.5 18v20M259.5 21v14M260.5 21v14M261.5 21v14M262.5 23v10M263.5 24v8M264.5 23v10M265.5 24v8M266.5 24v8M267.5 24v8M268.5 25v6M269.5 25v6M270.5 7v42M271.5 7v42M272.5 7v42M273.5 7v42M274.5 7v42M275.5 7v42M276.5 6v44M277.5 6v44M278.5 6v44M279.5 6v44M280.5 5v46M281.5 6v44M282.5 6v44M283.5 6v44M284.5 6v44M285.5 6v44M286.5 6v44M287.5 6v44M288.5 6v44M289.5 8v40M290.5 19v18M291.5 23v10M292.5 4v48M293.5 5v46M294.5 6v44M295.5 6v44M296.5 6v44M297.5 6v44M298.5 5v46M299.5 5v46M300.5 6v44M301.5 6v44M302.5 6v44M303.5 8v40M304.5 20v16M305.5 23v10M306.5 23v10M307.5 24v8M308.5 25v6M309.5 25v6M310.5 25v6M311.5 25v6M312.5 26v4M313.5 26v4M314.5 26v4M315.5 23v10M316.5 23v10M317.5 24v8M318.5 24v8M319.5 25v6M320.5 25v6M321.5 25v6M322.5 25v6M323.5 25v6M324.5 25v6M325.5 25v6M326.5 7v42M327.5 7v42M328.5 7v42M329.5 7v42M330.5 7v42M331.5 7v42M332.5 7v42M333.5 6v44M334.5 7v42M335.5 6v44M336.5 6v44M337.5 6v44M338.5 9v38M339.5 9v38M340.5 8v40M341.5 8v40M342.5 8v40M343.5 8v40M344.5 7v42M345.5 8v40M346.5 8v40M347.5 8v40M348.5 7v42M349.5 14v28M350.5 22v12M351.5 23v10M352.5 24v8M353.5 25v6M354.5 24v8M355.5 25v6M356.5 25v6M357.5 25v6M358.5 25v6M359.5 25v6" fill="none" stroke="#d4a1f1" stroke-width=".77"/></svg></div>
+</div>
+<p class="loadState" id="fxloading" role="status" hidden></p>
+<div class="fxswitch" role="group" aria-label="音色处理阶段和声道">
+ <button type="button" id="fxstep0" aria-pressed="true"><b>01</b>处理前</button>
+ <button type="button" id="fxstep1" aria-pressed="false"><b>02</b>柔化高频</button>
+ <button type="button" id="fxstep2" aria-pressed="false"><b>03</b>再拓宽</button>
+ <button type="button" id="fxmono" aria-pressed="false" title="合并左右声道，检查单声道听感">单声道</button>
+</div>
+<p id="fxtip" aria-live="polite">先听每个音刚响起时的锐度，再点「柔化高频」。切换时会保持拍位。</p>
+<p class="fxsmall">循环第 17–20 小节。起始音色已包含失真，尚未加入最后的均衡和立体声拓宽。下载文件与「处理前」对应，44.1 kHz、16 位、立体声。</p>
+<p id="fxerr" role="alert" hidden></p>
+</section>
+
+
+
+
+
+<div class="labnote">
+ <p><b>先建一个练习副本。</b> 有音频工程时，在访达选中 <b>Night Relay - Hard.logicx</b>，按 <kbd>⌘ D</kbd> 复制并打开副本。也可以先打开 <a href="downloads/Night-Relay-Hard.mid" download="Night Relay - Hard.mid">配套 MIDI ↓</a>，或新建 174 BPM、4/4 的空白工程。十条成品轨已包含效果和音量变化。解压练习素材，将要练的 WAV 拖到轨道区最下方空白处，左边缘对准文件名中的小节号。静音对应的成品轨，再播放。来回切换时只留一条同类音轨发声。</p>
+ <p><b>找插件。</b> 按 <kbd>X</kbd> 打开混音器，找到练习轨，在 <b>Audio FX</b> 空槽中按名称查找插件。效果从上往下串联，点插件的电源按钮可旁通。对比时先把响度调近。成品由合成、采样与离线处理生成，下列 Logic 参数提供接近这个听感的练习起点。</p>
+ <details class="nr-apple-lens"><summary>看截图　在混音器的哪一行加效果？</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:825px;--nral-m:575px"><img width="1304" height="348" loading="lazy" decoding="async" alt="混音器上方的输入与音频效果插槽" src="images/logic-05.png"></button><figcaption>找到练习轨所在的竖列。蓝色 Compressor 和 Channel EQ 所在的行就是放效果的地方。点这一列里相同位置的空槽，再从列表选插件。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpbc219818/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details><p class="links"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp7989b5cd/mac">插入与旁通插件</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp5a8ef872/mac">查找插件</a></p>
+</div>
+<nav class="labnav" aria-label="实战目录">
+ <button data-unit="tone">去刺与拓宽</button><button data-unit="drive">主旋律力度</button><button data-unit="rhythm">踩点与重踢</button><button data-unit="space">贝斯空间</button><button data-unit="volume">分段音量</button><button data-unit="other">其他音轨</button>
+</nav>
+<details id="tone" class="further unit" open><summary>01　让主旋律更柔和，保留起音与力度</summary>
+ <p><b>素材</b>　09 Lead - 017 - EQ.wav　·　从 17 拖到 21 循环。这个文件和上方播放器的「处理前」完全对应。它已经有失真，练习时不用再加一次失真。</p>
+ <div class="plugpath"><span>Channel EQ</span> → <span>Direction Mixer</span> → <span>Gain</span></div>
+ <ol>
+  <li><b>减少刺耳感。</b> 在「EQ → Channel EQ」打开 Analyzer。选中间的两个钟形频段，分别输入下表参数。频率决定削哪里，增益决定削多少，Q 越小，受影响的范围越宽。</li>
+ </ol>
+ <div class="labscroll"><table><thead><tr><th>钟形频段</th><th>频率</th><th>增益</th><th>Q</th><th>切换旁通时听什么</th></tr></thead><tbody>
+ <tr><td>第一处</td><td>2,400 Hz</td><td>−4.2 dB</td><td>1.05</td><td>高音 F 的尖锐感减轻，短音仍有轮廓。</td></tr>
+ <tr><td>第二处</td><td>4,600 Hz</td><td>−1.7 dB</td><td>0.80</td><td>每个音开头的沙粒感稍软，旋律没有退到鼓后。</td></tr>
+ </tbody></table></div><details class="nr-apple-lens"><summary>看截图　Channel EQ 的三个数字</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:850px;--nral-m:614px"><img width="1226" height="489" loading="lazy" decoding="async" alt="Channel EQ 频段图和下方彩色数字，左下角为 Analyzer" src="images/logic-06.png"></button><figcaption>点顶部的绿色钟形图标，再看下方同色的三行数字。第一行调频率，第二行调增减量，第三行调 Q。图中加了 2 dB，本课要往下减，先确认第二行有负号。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1edc1d7/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details>
+ <ol start="2">
+  <li><b>把中心留住。</b> 在「Imaging → Direction Mixer」选 LR，Direction 保持 0°。打开 Split，Crossover 设为 300 Hz。低频 Spread 保持 1.00，高频从 1.00 缓慢提高到 1.15–1.20。注意中心音高应当清楚，只有两侧变宽。<details class="nr-apple-lens"><summary>看截图　Direction Mixer 的分频开关</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:535px;--nral-m:352px"><img width="684" height="447" loading="lazy" decoding="async" alt="Direction Mixer 左侧为 Input、Split 和 Crossover，右侧为两个 Spread 滑块" src="images/logic-07.png"></button><figcaption>图中左上角亮着 MS。练习时点它左边的 LR。打开左下方 Split，把 Crossover 调到 300 Hz。中间两个 Direction 设 0°，右下 Spread Low 保持 1.00，只推宽右上的 Spread High。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef240d9d7/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details></li>
+  <li><b>补一点短反射。</b> 想更接近成品，可在 Sends 选一个空闲 Bus，在新 Aux 上插入 Stereo Delay。关 Tempo Sync 和 Stereo Link，左右时间分别约 12、19 ms，Feedback 和 Crossfeed 均设 0，左右 Mix 设 100% 湿声。低切约 350 Hz，高切约 1.6 kHz。发送从 −24 dB 慢慢加到 −18 dB 左右，感觉到空间就停。成品中的短反射只叠到两侧，这个发送法是近似练习。</li>
+  <li><b>补偿响度。</b> 用末端 Gain 调整电平，先试 +1 dB，再打开伴奏一起听。成品两段 Drop 在处理后约补了 1.3 dB。前奏、间奏和尾声的音色本来较柔和，两处削减深度减半就够。若短音开始发闷，先把 2,400 Hz 的削减改成 −3 dB，别急着把整轨推大。</li>
+  <li><b>检查单声道。</b> 在 Stereo Out 最后插入立体声版 Gain，点 Mono，检查 Lead 是否发空、主音是否消失。如有问题，先减少短延迟发送，再收窄 Spread。导出前关掉 Mono。网页上方的「单声道」也可做相同听辨。</li>
+ </ol>
+ <p class="links"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1edc1d7/mac">Channel EQ</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef240d9d7/mac">Direction Mixer</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef18b892f/mac">Stereo Delay</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef2d8c650/mac">Gain</a></p>
+</details>
+<details id="drive" class="further unit"><summary>02　把主旋律做得更凶，同时避免高频扎耳</summary>
+ <p><b>素材</b>　09 Lead - 017 - Drive.wav　·　这段是加重音色之前的拨弦合成器。它和 EQ 练习片段是两种不同的起点，做练习时只开其中一条。</p>
+ <ol>
+  <li><b>先做颗粒。</b> 在练习轨插入「Distortion → Overdrive」。从 Drive 3 dB、Tone 6 kHz 开始，逐渐加到约 6 dB。每加一次 Drive，就用 Output 把响度调回接近旁通时。让延音有一点粗糙，同时仍能分清第 17 小节第二个短音 E♭。<details class="nr-apple-lens"><summary>看截图　Overdrive 的 Drive、Tone 和 Output</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:675px;--nral-m:435px"><img width="875" height="402" loading="lazy" decoding="async" alt="Overdrive 左上方控制失真量，左下方控制音色，旁边是输出音量" src="images/logic-08.png"></button><figcaption>先只动左上 Drive，听颗粒的变化。太亮就往回拧左下 Tone。用旁边的 Output 把开关效果前后的音量调到接近，免得把更响误听成更好。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1a8f10b/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details></li>
+  <li><b>再加厚度。</b> 在配套 MIDI 练习工程中，新建软件乐器轨，按住 <kbd>⌥</kbd> 把 09 Lead 片段拖到新轨同一位置。在片段检查器把副本的移调设为 −12 半音。选较暗的锯齿波音色，副轨推子从比主轨低 15 dB 的位置开始，慢慢加到能听见厚度。</li>
+  <li><b>让底鼓和低音有位置。</b> 只在低八度副轨插入 Channel EQ，低切从 170 Hz、12 dB/倍频程试起。保留第 2 拍前的短音。若旋律和 Reese 粘在一起，先把副轨再降 2 dB。最后用第 01 节的 EQ 方法微调。</li>
+ </ol>
+ <p>成曲还用到轻微失谐的锯齿波、低八度调频声部和变化的共振峰。想听出哪一步在起作用，在音频练习中旁通失真，再在 MIDI 练习中静音副轨。前者主要影响颗粒，后者主要影响厚度。</p>
+ <p class="links"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1a8f10b/mac">Overdrive</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0d424/mac">拷贝片段</a></p>
+</details>
+<details id="rhythm" class="further unit"><summary>03　把旋律重音对上鼓点，再做四拍重踢</summary>
+ <p><b>素材</b>　单独打开 Night Relay - Hard.mid。在 09 Lead 的 MIDI 片段上按 <kbd>P</kbd>，放大第 17 小节。把吸附网格设为十六分音符，每拍是四格。下表中的 1、5、9、13 分别是四个正拍。</p><details class="nr-apple-lens"><summary>看截图　把吸附设为十六分音符</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:376px;--nral-m:274px"><img width="716" height="1280" loading="lazy" decoding="async" alt="钢琴卷帘的 Snap 菜单中列出了 1/16 和 1/16 T" src="images/logic-09.png"></button><figcaption>在钢琴卷帘的 Snap（吸附）菜单中点 1/16。不要点下面带 T 的一项，那是三连音。选中后，每拍正好能放四个等长的小格。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa9051d7a/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details>
+ <div class="labscroll"><table><thead><tr><th>音符</th><th>C</th><th>E♭</th><th>F</th><th>C</th><th>A♭</th></tr></thead><tbody>
+ <tr><td>先试反拍句</td><td>3</td><td>6</td><td>7</td><td>11</td><td>15</td></tr>
+ <tr><td>第 17 小节</td><td>1</td><td>4</td><td>5</td><td>11</td><td>13</td></tr>
+ <tr><td>第 89 小节</td><td>1</td><td>4</td><td>5</td><td>9</td><td>13</td></tr></tbody></table></div>
+ <ol>
+  <li><b>听出切分。</b> 在新练习轨按第一行放置五个短音，先用一格长。只听 Kick、Snare 和练习旋律。这时只有第二个 C 与主鼓同时起音。</li>
+  <li><b>锁住四个重音。</b> 依照第二行移动起点，音高不动。Kick 落在第 1、11 格，Snare 落在 5、13 格。保留第 4 格较弱的 E♭，力度试 65–75，其他重音试 95–110。整个乐句统一左移会连本来踩准的音一起挪走，所以要分开拖动。</li>
+  <li><b>做 Hardcore 段。</b> 看第 89–92 小节的 01 Kick。每小节第 1、5、9、13 格放底鼓，军鼓仍在第 5、13 格。把第 89 小节第二个 C 提前两格到第 9 格。如此连续四小节，共 16 下重踢。让低音更短，给失真鼓尾让位。</li>
+  <li><b>切回 DnB。</b> 在第 93 小节改回第 1、11 格底鼓。第 96 小节让底鼓、主军鼓和旋律在第 11 格同时落下，空出第 4 拍。回到「分轨听练」，用半速对照 89–92 与 93–96。</li>
+ </ol>
+ <p class="links"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa904cb3a/mac">画音符</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa8fee137/mac">调整力度</a></p>
+</details>
+<details id="space" class="further unit"><summary>04　把 Reese 的摩擦声推向两侧，超低音留在中央</summary>
+ <p><b>素材</b>　06 Reese - 065 - Width.wav　·　放在第 65 小节，循环到 69。保留 05 Sub，静音成品 06。第 66 小节没有新的主旋律音符，可以专心听贝斯。</p>
+ <ol>
+  <li><b>保留直接声。</b> 06 练习轨声像居中。在它的 Sends 选一个没用的 Bus，给新出现的 Aux 取名 Reese Room。05 Sub 不发送到这条总线。</li>
+  <li><b>只展开摩擦声。</b> 在 Aux 第一个插槽用 Channel EQ 低切 300–350 Hz，再把高切设在 5–6 kHz。第二个插槽放 Stereo Delay，取消速度同步和左右链接，左 11 ms、右 19 ms，Feedback 与 Crossfeed 都为 0，左右输出 Mix 都设为 100%。<details class="nr-apple-lens"><summary>看截图　Stereo Delay 的左右延迟时间</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:795px;--nral-m:540px"><img width="1091" height="713" loading="lazy" decoding="async" alt="Stereo Delay 左右延迟时间、右上角同步与链接、右下角输出比例" src="images/logic-10.png"></button><figcaption>先在右上角关闭音符和链条按钮，才能独立调整左右时间。左边和中间分别是左、右声道。本节在辅助轨上操作，把右下角的两根输出推子都设成 100%。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef18b892f/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details></li>
+  <li><b>加短房间。</b> 在同一 Aux 后面接 ChromaVerb，选 Room，Pre-delay 约 15 ms，Decay 约 0.6 秒。这里的输入已是纯延迟信号，混响先设 Dry 80%、Wet 20%。从 −24 dB 慢慢推高发送量，先试 −16 dB。静音 Aux 做对比。若能听出两次清晰的音头，减少发送量。</li>
+  <li><b>检查重心。</b> 只开 05，再把 06 和 Aux 加回来。低音重量应该在中间，左右多出流动的粗糙感。切到单声道时，若低频明显变薄，把 Aux 的低切调高或把发送量收回。网页可选「65–68 → 贝斯 → 单声道」验证。</li>
+ </ol>
+ <p class="links"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp8e8e6538/mac">效果发送</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef18b892f/mac">立体声延迟</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp11de9ce7/mac">ChromaVerb</a></p>
+</details>
+<details id="volume" class="further unit"><summary>05　平衡主旋律与贝斯，单独托起前奏和尾声</summary>
+ <p><b>素材</b>　09 Lead - 001 - Level.wav　·　从第 1 小节放入，长度 112 小节。这条练习音频保留最终音色和基础电平，撤掉了下表的分段增益。练习时只开它与伴奏，静音成品 09。表中数值都相对于练习文件，<strong>不要再次加到成品上</strong>。</p>
+ <ol>
+  <li>在练习轨 Audio FX 最后加入「Utility → Gain」，先设 0 dB，轨道音量推子保持 0 dB。按 <kbd>A</kbd> 展开自动化，选 Track 和 Read，在参数菜单选刚加入的 Gain 插件的 Gain 参数。这样尾声可以调到 +11 dB。</li>
+  <li>在自动化线上点四个点。例如第 17 小节前约一拍放第一个点，保持 0 dB，第二个点放在第 17 小节起点，拖至 +3 dB。第三个点保持到第 48 小节的最后一拍，再在第 49 小节起点放第四个点，回到 0 dB。相邻段落都有增益时，直接用短斜线连到下一段的目标值。</li>
+  <li>先独奏 06 和练习轨，再加入 01、02、05，最后听全曲。旋律出现时应能哼清音高，停顿时仍能听清贝斯。若某个音只在军鼓处被盖住，先局部微调 0.5–1 dB，不必把整段继续推大。</li>
+ </ol>
+ <details class="nr-apple-lens"><summary>看截图　按 A 后，在哪里选参数、画折线？</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:755px;--nral-m:446px"><img width="992" height="278" loading="lazy" decoding="async" alt="轨道头的 Track、Read 和 Volume 菜单，以及横向自动化线" src="images/logic-11.png"></button><figcaption>按 A 后找左边的 Track 和 Read。图中当前参数是 Volume。点这个名字，在菜单中改选刚插入的 Gain 插件下面的 Gain 参数。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a3f099/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:805px;--nral-m:494px"><img width="1168" height="416" loading="lazy" decoding="async" alt="自动化线上有多个点，鼠标向上拖动其中一个点" src="images/logic-12.png"></button><figcaption>先在线上点出四个点，再向上拖中间两个点。每个点决定这个位置的音量，连线决定过渡有多快。图中用音量曲线演示。本节在 Gain 曲线上画。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a3327b/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details><div class="labscroll"><table><thead><tr><th>小节</th><th>练习轨增益</th><th>该听哪一处</th></tr></thead><tbody>
+ <tr><td>1–4</td><td>0 dB</td><td>电钢琴先露出来。第一句旋律要到第 5 小节才起音。</td></tr>
+ <tr><td>5–8</td><td>+8 dB</td><td>第一句和回答都有清楚的起音，铺底继续托住和弦。</td></tr>
+ <tr><td>9–16</td><td>+7.5 → +6 → +4.5 → 0 dB</td><td>让第 9 小节的旋律高出和弦，随军鼓加密逐渐回落。最后的空隙收回增益。</td></tr>
+ <tr><td>17–48</td><td>+3 dB</td><td>第一段 Drop，旋律与鼓一起进入时，贝斯仍有完整轮廓。</td></tr>
+ <tr><td>49–64</td><td>0 dB</td><td>间奏和蓄力保留空间。第 65 小节前一拍开始抬高。</td></tr>
+ <tr><td>65–88</td><td>+3.5 dB</td><td>更厚的 Reese 出现。第 66 小节让它自己说完一句。</td></tr>
+ <tr><td>89–92</td><td>+1.5 dB</td><td>四拍重踢时两层低音已让位，旋律只需小幅提升。</td></tr>
+ <tr><td>93–96</td><td>+3.5 dB</td><td>切分底鼓回来，主旋律仍清楚。留出第 96 小节末的停顿。</td></tr>
+ <tr><td>97–100</td><td>+5 dB</td><td>鼓还在，短句要在低音之上可辨。101–104 没有新起音，先回 0。</td></tr>
+ <tr><td>105–107</td><td>+8 dB</td><td>最后一次回答要能穿过电钢琴和长和弦。</td></tr>
+ <tr><td>108–112</td><td>+10.5 → +11 → 0 dB</td><td>第 108 小节第 2 拍的 E 到 +10.5，第 109 小节第 1 拍的 F 到 +11。等音符结束后逐渐降回 0，让自然尾音消散。</td></tr>
+ </tbody></table></div>
+ <p>表格给出主要落点，成曲还在音符间做了短过渡。想回听实际结果，先静音练习轨，再打开成品 09；比较两次播放时不要让它们叠加。</p>
+ <p class="links"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a6ab26/mac">读取自动化</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a1ea03/mac">制作音量曲线</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef2d8c650/mac">使用增益</a></p>
+</details>
+<div id="other" class="otherTitle"><p class="eyebrow">节奏与配器</p><h3>用其他八条轨道把听感拼完整</h3>
+<p>以下用配套 MIDI 练习工程，选择合适的乐器音色，再按步骤添加效果。点标题展开每组练习。</p></div>
+<details class="further"><summary>01–02　底鼓要有冲击力，军鼓要有空间</summary>
+<p>成曲的十条 WAV 已包含效果。以下用 <b>Night Relay - Hard.mid</b> 的独立练习工程，给 01–04 各选一套鼓音色。按 <kbd>X</kbd> 找到对应通道条。选音色用「乐器」插槽，加效果用「Audio FX」空槽。下面的数字是练习起点。按住 <kbd>⌥</kbd> 点效果插槽可旁通，再点一次恢复。尽量把开关效果前后的响度调到接近。</p>
+<p><b>01 Kick · 让尾音带点颗粒。</b> 循环第 89–92 小节，在 01 上插入「Distortion → Overdrive」。Drive 从 3 dB 试起，Tone 设在 4 kHz 附近，用 Output 补偿音量。听每一下底鼓后面是否多了一点粗糙感。若第一下冲击反而变扁，减小 Drive。</p>
+<p><b>02 Snare · 保留清脆的鼓头。</b> 在 02 上插入「Reverb → ChromaVerb」，选 Room。Dry 保持 100%，Wet 从 8% 开始，Pre-delay 设 15 ms，Decay 设 0.4 秒。听第 2、4 拍之后的一点房间声。若它盖住了下一下踩镲，先减小 Wet。</p>
+<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp7989b5cd/mac">插件与旁通</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1a8f10b/mac">Overdrive</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp11de9ce7/mac">ChromaVerb</a></details>
+<details class="further"><summary>03–04　用力度和滚奏做出紧迫感</summary>
+<p><b>03 Hats · 让反拍突出。</b> 选 03 的 MIDI 片段，按 <kbd>P</kbd> 放大第 17 小节。选中每拍后半拍的闭镲，拖动「力度」滑块，让它们落在 100–110 左右。正拍的闭镲试 55–80。跟着数「1 和 2 和」，听「和」怎么把下一拍带出来。最后一下开镲单独保留。</p><details class="nr-apple-lens"><summary>看截图　Velocity 控制敲击力度</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:582px;--nral-m:390px"><img width="826" height="216" loading="lazy" decoding="async" alt="钢琴卷帘中的 Velocity 滑块与选中的 MIDI 音符" src="images/logic-13.png"></button><figcaption>选中一条表示踩镲的音符，拖左边的 Velocity 滑块。向右加重，向左减轻。力度只改选中的音符，整轨的音量推子保持原位。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa8fee137/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details>
+<p><b>04 Break · 让碎鼓穿过主鼓的空隙。</b> 看第 68 小节最后一拍。从第 4 拍后四分之一拍开始，六下短音以三十二分音符的间距挤进结尾。用力度工具把中间几下拉轻，最后一下留在 115 左右。在 04 的 Audio FX 插入 Channel EQ，打开最左侧高通，试 190 Hz、12 dB/倍频程。把 01 加进来，听底鼓是否更清楚。若碎鼓只剩薄薄的噪声，就降低高通频率。</p>
+<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa8fee137/mac">MIDI 力度</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1edc1d7/mac">Channel EQ</a></details>
+<details class="further"><summary>05、07、08　用单一低音托住两层和弦</summary>
+<p><b>05 Sub · 把重量放在中间。</b> 在 05 的乐器插槽载入 ES2。把振荡器混音三角形的指针移到 1 号角，振荡器 1 选正弦波，粗调设 0 个半音，声像居中。第 17 小节的 F 约为 44 Hz。加入 01，听底鼓敲下时能否分清短促的冲击和持续的低音。若相互遮盖，试本页的侧链练习。</p>
+<p><b>07 Keys · 让和弦有敲击感。</b> 在 07 的乐器插槽选 Vintage Electric Piano。按 <kbd>P</kbd>，选第 17 小节开头的和弦音，拖右边缘把它们缩到约一拍。保留各音的起点差异，听几根琴键先后落下的感觉。</p>
+<p><b>08 Pad · 接住琴声的尾巴。</b> 给 08 选柔和的合成器 Pad 音色，把第 17 小节起的和弦维持近两小节。插入 ChromaVerb，Decay 从 2.5 秒、Wet 从 12% 开始，Dry 保持 100%。轮流静音 07 和 08。目标是听清电钢琴每次起音，松键后和声仍连在一起。</p>
+<a href="https://support.apple.com/zh-cn/guide/logicpro/lgsia126e54/mac">ES2 振荡器</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcpa90a4474/mac">修改音长</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp11de9ce7/mac">混响参数</a></details>
+<details class="further"><summary>10 FX　让扫频在重拍前停下来</summary>
+<p>先在音频工程独奏 10 FX，听第 61–65 小节。然后回到 MIDI 练习工程，新建一条软件乐器轨，载入 ES2。把混音三角形的指针移到 3 号角，振荡器 3 选 Noise，先把推子降到 −24 dB。用铅笔画一个从第 61 小节开头到第 64 小节第 3 拍的长音。</p>
+<p>插入 Channel EQ，打开最右侧的低通，斜率试 12 dB/倍频程。按 <kbd>A</kbd> 显示自动化，在这条轨的参数菜单选 Channel EQ 的高切频率（High Cut Frequency）。在长音起点和终点各点一下自动化线，把两点分别拖到约 500 Hz 和 8 kHz。让噪声逐渐变亮，停半小节再听第 65 小节的第一下底鼓。若底鼓仍被盖住，缩短合成器的 Release 或把音符再收短一点。</p>
+<a href="https://support.apple.com/zh-cn/guide/logicpro/lgsia125b96/mac">ES2 波形</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1edc1d7/mac">高切滤波器</a>　<a href="https://support.apple.com/zh-cn/guide/logicpro/lgcp00e320cb/mac">自动化参数</a></details>
+<details class="further"><summary>进阶听法　为什么低音很重，底鼓却能听清？</summary>
+<p>第 89 小节，底鼓从切分节奏变成每拍一次，失真尾音也变长。制作时同时收低了 Sub 和 Reese，每次底鼓出现时再短暂压低低音，给底鼓的起音腾出空间。切到第 93 小节，听低音重新填进两次底鼓之间的空隙。</p>
+<p>这些音量变化已经写进音频。要体验类似的侧链压缩，在练习副本中按 X，在持续发声的低音轨的 Audio FX 空槽选择 Dynamics → Compressor，在插件顶部的 Side Chain 选择 01 Kick，把 Ratio 设为 4:1，Attack 约 3 ms，Release 约 100 ms，关闭自动补偿增益，慢慢降低 Threshold，直到每下底鼓触发约 2–3 dB 的衰减。以上是练习起点。旁通插件再听一遍，避免重复压缩让低音过薄。</p>
+<details class="nr-apple-lens"><summary>看截图　Compressor 的压缩量与恢复速度</summary><figure><button type="button" class="nral-scroll" aria-label="放大截图" style="--nral-w:785px;--nral-m:555px"><img width="955" height="625" loading="lazy" decoding="async" alt="Compressor 的 Threshold、Ratio、Attack、Release 和 Auto Gain 控件" src="images/logic-14.png"></button><figcaption>在图中找到中间的 Ratio、左边的 Threshold 和下一排的 Attack、Release。手动设定恢复时间时关掉 Release 右边的 AUTO，Auto Gain 选 OFF。选 01 Kick 要用插件窗口顶栏的 Side Chain 来源菜单，截图只显示下方的插件面板。<div class="nral-ref"><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1bec0a5/mac" target="_blank" rel="noopener noreferrer">查看操作说明</a>　·　截图为操作示例，请按本课数值设置。点图放大，双指可缩放。</div></figcaption></figure></details><a href="https://support.apple.com/zh-cn/guide/logicpro/lgcef1bec9f3/mac">使用 Compressor</a></details>
+
+<div class="endline"><span>练习素材只包含需要动手调整的音轨。完成后回到分轨听练，先听单轨，再放进全混音。</span><button data-go="0">回到分轨听练 ↑</button></div>
+
+</section>
+</main>
+<dialog id="lens" aria-labelledby="lensTitle">
+  <div class="lensTop"><b id="lensTitle">操作截图</b><button id="actual">原尺寸</button><button id="exitLens">关闭 ×</button></div>
+  <div id="lensBody"><img id="preview" alt=""></div>
+</dialog>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="studio.js" defer></script>
+</body>
+</html>
